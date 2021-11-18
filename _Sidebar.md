@@ -1,5 +1,28 @@
 指令相关
 - 构建&部署
-  - [**部署 deploy**](zh/command/deploy.md) 
-- 
-  - [指标查询 metrics](zh/command/metrics.md)
+  - [**部署 deploy**](https://github.com/devsapp/fc/tree/main/docs/zh/command/deploy.md) 
+  - [**构建 build**](https://github.com/devsapp/fc/tree/main/docs/zh/command/build.md)
+  - [移除 remove](https://github.com/devsapp/fc/tree/main/docs/zh/command/remove.md)
+- 可观测性
+  - [指标查询 metrics](https://github.com/devsapp/fc/tree/main/docs/zh/command/metrics.md)
+  - [日志查询 logs](https://github.com/devsapp/fc/tree/main/docs/zh/command/logs.md)
+- 调用&调试
+  - [**本地调用 local**](https://github.com/devsapp/fc/tree/main/docs/zh/command/local.md)
+  - [远程调用 invoke](https://github.com/devsapp/fc/tree/main/docs/zh/command/invoke.md) 
+  - [**端云联调 proxied**](https://github.com/devsapp/fc/tree/main/docs/zh/command/proxied.md)
+  - [远程调试 remote](https://github.com/devsapp/fc/tree/main/docs/zh/command/remote.md) 
+  - [内存&并发度探测 eval](https://github.com/devsapp/fc/tree/main/docs/zh/command/eval.md) 
+- 发布&配置
+  - [**版本 version**](https://github.com/devsapp/fc/tree/main/docs/zh/command/version.md)
+  - [**别名 alias**](https://github.com/devsapp/fc/tree/main/docs/zh/command/alias.md) 
+  - [预留 provision](https://github.com/devsapp/fc/tree/main/docs/zh/command/provision.md) 
+  - [按量资源 ondemand](https://github.com/devsapp/fc/tree/main/docs/zh/command/ondemand.md)
+  - [层 layer](https://github.com/devsapp/fc/tree/main/docs/zh/command/layer.md)
+- 其他功能
+  - [**硬盘挂载 nas**](https://github.com/devsapp/fc/tree/main/docs/zh/command/nas.md)
+  - [计划变更 plan](https://github.com/devsapp/fc/tree/main/docs/zh/command/plan.md)
+  - [查看函数 info](https://github.com/devsapp/fc/tree/main/docs/zh/command/info.md)
+  - [**资源同步 sync**](https://github.com/devsapp/fc/tree/main/docs/zh/command/sync.md)
+  - [压测 stress](https://github.com/devsapp/fc/tree/main/docs/zh/command/stress.md)
+  - [API调用 api](https://github.com/devsapp/fc/tree/main/docs/zh/command/api.md) 
+  - [Fun项目迁移 fun2s](https://github.com/devsapp/fc/tree/main/docs/zh/command/fun2s.md)
